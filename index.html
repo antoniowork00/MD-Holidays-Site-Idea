@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Hellas – Work & Internship Opportunities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <img src="mdhellaslogo.png" alt="MD Hellas Logo" class="navbar__logo">
+    <div class="navbar__links">
+        <a href="index.html" class="active">Home</a>
+        <a href="OUR_COMPANY.html">Our Company</a>
+        <a href="recruiments.html">Recruitments</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="OUR_COMPANY.html">Our Company</a>
+    <a href="recruiments.html">Recruitments</a>
+    <a href="internship.html">Internships</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+</div>
+
+<div class="page-hero">
+    <h1>Welcome to MD Hellas</h1>
+    <p>Your trusted partner for work, internships and European mobility programs since 1999.</p>
+</div>
+
+<div class="section--full">
+    <div class="section__inner">
+        <div class="two-col">
+            <div class="two-col__text">
+                <h2 class="section__title">Our Company</h2>
+                <p class="section__text section__text--left">
+                    In MD Hellas we help you find the right job to match your qualifications, host internships and implement European programs.
+                    We establish partnerships with private and public bodies, educational and vocational institutions, companies and student groups.
+                    In 20 years of experience we have created training and work opportunities abroad for more than 20,000 people and hosted more than 50,000 students.
+                </p>
+                <a href="OUR_COMPANY.html" class="btn">Learn More</a>
+            </div>
+            <img src="CEO-1.jpg" alt="MD Hellas Team">
+        </div>
+    </div>
+</div>
+
+<div class="section" style="padding-top: 72px; padding-bottom: 72px;">
+    <h2 class="section__title section__title--center">What We Offer</h2>
+    <div class="cards-grid">
+        <div class="card">
+            <h3>Recruitment</h3>
+            <p>As an innovative recruiting company, we connect you directly with our clients — increasing your chances of landing a role that truly fits you.</p>
+            <ul class="feature-list" style="margin-top: 14px;">
+                <li>Positions in top companies & clinics</li>
+                <li>Interview preparation</li>
+                <li>Full career guidance</li>
+            </ul>
+            <a href="recruiments.html" class="btn btn--outline">View Opportunities</a>
+        </div>
+        <div class="card">
+            <h3>Internships in Greece</h3>
+            <p>Gain real-world experience in Crete while improving your language skills and building an international professional network.</p>
+            <ul class="feature-list" style="margin-top: 14px;">
+                <li>Erasmus+ programme support</li>
+                <li>Accommodation included</li>
+                <li>Airport pickup & cultural events</li>
+            </ul>
+            <a href="internship.html" class="btn btn--outline">Discover Internships</a>
+        </div>
+        <div class="card">
+            <h3>European Programs</h3>
+            <p>We implement Erasmus+, Leonardo Da Vinci and other European mobility programs that open doors to careers across Europe.</p>
+            <ul class="feature-list" style="margin-top: 14px;">
+                <li>Erasmus+ KA1 & KA2</li>
+                <li>Mobi Pro & IDA programs</li>
+                <li>Full documentation support</li>
+            </ul>
+            <a href="OUR_COMPANY.html" class="btn btn--outline">Find Out More</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer__inner">
+        <img src="mdhellaslogo.png" alt="MD Hellas Logo" class="footer__logo">
+        <div class="footer__info">
+            <strong>MD Hellas</strong><br>
+            <strong>Address:</strong> Mafsolou 133, Heraklion – Crete<br>
+            <strong>Phone:</strong> +30 2810 330009<br>
+            <strong>Email:</strong> <a href="mailto:info@md-hellas.gr">info@md-hellas.gr</a> / <a href="mailto:mdhellasgroup@gmail.com">mdhellasgroup@gmail.com</a>
+        </div>
+    </div>
+    <div class="footer__bottom">© MD Hellas – Zoumi Georgia. All rights reserved.</div>
+</footer>
+
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+        mobileMenu.classList.toggle('open');
+    });
+</script>
+</body>
+</html>

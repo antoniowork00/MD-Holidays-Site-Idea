@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Hellas – Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <img src="mdhellaslogo.png" alt="MD Hellas Logo" class="navbar__logo">
+    <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="OUR_COMPANY.html">Our Company</a>
+        <a href="recruiments.html">Recruitments</a>
+        <a href="internship.html">Internships</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="OUR_COMPANY.html">Our Company</a>
+    <a href="recruiments.html">Recruitments</a>
+    <a href="internship.html">Internships</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+</div>
+
+<div class="page-hero">
+    <h1>Contact Us</h1>
+    <p>For any questions or other concerns, please feel free to reach out — we are happy to help.</p>
+</div>
+
+<div class="section">
+    <div class="contact-grid">
+        <div class="contact-item">
+            <img src="callus.jpg" alt="Phone">
+            <p>+30 2810 330009</p>
+            <span>Give us a call</span>
+        </div>
+        <div class="contact-item">
+            <img src="mail.jpg" alt="Email">
+            <p><a href="mailto:info@md-hellas.gr">info@md-hellas.gr</a></p>
+            <span>Send us an email</span>
+        </div>
+        <div class="contact-item">
+            <img src="openinghours.jpg" alt="Opening Hours">
+            <p>09:00 – 14:00</p>
+            <span>Monday to Friday</span>
+        </div>
+    </div>
+</div>
+
+<div class="section--full">
+    <div class="section__inner">
+        <div class="two-col">
+            <div class="two-col__text">
+                <h2 class="section__title">Find Us</h2>
+                <p class="section__text section__text--left">
+                    Our office is located in the heart of Heraklion, the capital of Crete. We welcome walk-in visitors during opening hours, and our team is always ready to assist you with any enquiry — whether you are looking for a job, planning an internship, or seeking information about our European programmes.
+                </p>
+                <ul class="feature-list" style="margin-top: 16px;">
+                    <li><strong>Address:</strong> Mafsolou 133, Heraklion – Crete</li>
+                    <li><strong>Phone:</strong> +30 2810 330009</li>
+                    <li><strong>Email:</strong> info@md-hellas.gr</li>
+                    <li><strong>Email:</strong> mdhellasgroup@gmail.com</li>
+                    <li><strong>Hours:</strong> Monday – Friday, 09:00 – 14:00</li>
+                </ul>
+            </div>
+            <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md);">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.0!2d25.1305!3d35.3387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDIwJzE5LjMiTiAyNcKwMDcnNDkuOCJF!5e0!3m2!1sen!2sgr!4v1700000000000"
+                    width="100%"
+                    height="320"
+                    style="border:0; display:block;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="MD Hellas location map">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer__inner">
+        <img src="mdhellaslogo.png" alt="MD Hellas Logo" class="footer__logo">
+        <div class="footer__info">
+            <strong>MD Hellas</strong><br>
+            <strong>Address:</strong> Mafsolou 133, Heraklion – Crete<br>
+            <strong>Phone:</strong> +30 2810 330009<br>
+            <strong>Email:</strong> <a href="mailto:info@md-hellas.gr">info@md-hellas.gr</a> / <a href="mailto:mdhellasgroup@gmail.com">mdhellasgroup@gmail.com</a>
+        </div>
+    </div>
+    <div class="footer__bottom">© MD Hellas – Zoumi Georgia. All rights reserved.</div>
+</footer>
+
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+        mobileMenu.classList.toggle('open');
+    });
+</script>
+</body>
+</html>
